@@ -3739,8 +3739,6 @@ https://archive.org/download/aeonfluxfullseries/S%201%20EP%208.mp4
 https://archive.org/download/aeonfluxfullseries/S%201%20EP%209.mp4
 #EXTINF:-1 group-title="Serie TV / Internet Archive / Æon Flux Full Series / Stagione 1",S01E10
 https://archive.org/download/aeonfluxfullseries/S%201%20EP%2010.mp4
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Abruzzo",OndaTv (1984)
-https://tivusto.org/sh/ondatv1984
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Abruzzo",Rete Tv Italia
 https://57068da1deb21.streamlock.net/retetvitalia/retetvitalia/chunklist_w992954157.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Abruzzo",Rete8
@@ -3749,14 +3747,8 @@ https://64b16f23efbee.streamlock.net/rete8/rete8/playlist.m3u8
 https://59d39900ebfb8.streamlock.net/SuperJtv/SuperJtv/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Abruzzo",TV1 Sulmona
 https://5926fc9c7c5b2.streamlock.net/9114/9114/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Abruzzo",Telesirio
-https://www.telesirio.it/live/stream.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Abruzzo",Tv Sei (Offline)
-https://tivusto.org/sh/tvsei
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Basilicata",La Nuova Tv
 https://5dcabf026b188.streamlock.net/lanuovatvbas/livestream/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Basilicata",Lucania TV (Offline)
-https://cdn15.streamshow.it/cloud-lucaniatv/lucaniatv/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Basilicata",Set Tv Cilento
 https://stream1.aswifi.it/settv/live/index.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Calabria",ADN24
@@ -3765,8 +3757,6 @@ https://64b16f23efbee.streamlock.net/adn24tv/adn24tv/playlist.m3u8
 https://64b16f23efbee.streamlock.net/calabriatv/calabriatv/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Calabria",CalabriaUno TV
 https://635320cd397eb.streamlock.net/live/calabriaunolive/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Calabria",Calabriasona Tv
-https://59d7d6f47d7fc.streamlock.net/calabriasona/calabriasona/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Calabria",Esperia TV
 http://wms.shared.streamshow.it/esperiatv/esperiatv/chunklist_w1096393748.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Calabria",L'altro Corriere TV
@@ -3779,8 +3769,6 @@ https://streamcdnb4-f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/100197/SOrBD
 https://streamcdnb4-f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S47282891/JWjL3xqPf4bX/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Calabria",MediaSud Calabria
 https://5f22d76e220e1.streamlock.net/mediasud/mediasud/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Calabria",Onda Tv Calabria
-https://tivusto.org/sh/ondatvcal
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Calabria",Piana TV
 https://playerssl.telemia.tv/fileadmin/hls/PianaTV/pianatv_mediachunks.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Calabria",Promovideo Tv
@@ -3789,50 +3777,32 @@ https://media2021.rtvweb.com/promovideo_web/promovideo/chunklist_w926768377.m3u8
 https://w1.mediastreaming.it/calabriachannel/livestream/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Calabria",Reggio Tv
 https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Calabria",S1 TV Soverato Uno
-https://tivusto.org/sh/soverato1
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Calabria",Taurianova Tv
 https://5f22d76e220e1.streamlock.net/taurianovatv/taurianovatv/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Calabria",Tele Bruzzano
 https://playerssl.telemia.tv/fileadmin/hls/Telebruzzano/telebruzzano_mediachunks.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Calabria",Tele Magna Graecia
-https://tivusto.org/sh/telemagnagraecia
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Calabria",Tele Mia Extra
 https://playerssl.telemia.tv/fileadmin/hls/TelemiaExtra/telemiaextra_mediachunks.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Calabria",Tele Mia
 https://playerssl.telemia.tv/fileadmin/hls/TelemiaHD/telemia85_mediachunks.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Calabria",Telejonio
 http://59d7d6f47d7fc.streamlock.net/telejonio/telejonio/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Calabria",Telespazio Tv
-https://5f22d76e220e1.streamlock.net/Telespaziotv/Telespaziotv/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Calabria",Teleuropa Network (TEN)
 https://streamcdnb2-7640f9b3494e4d1fb307f886e3b60402.msvdn.net/live/S41081260/ohLhSxDNpDNC/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Calabria",Video Calabria
 https://streamcdnr1-a8a02dd9a49a4fc9810743615c65ab73.msvdn.net/live/S76734991/i6NeNqLYaspb/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Calabria",Video Touring
 https://streamingvideo.auranex.cloud/memfs/70baacad-47c6-41a6-aee0-86530c31e080.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Anteprima24
-https://tivusto.org/sh/anteprima24
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Canale 21 Campania
-https://streamcdnb1-0ff9dd7fe9b64bc08a5fc4ed525454c3.msvdn.net/live/S38994111/B7j0ql4XaZtE/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Canale 8
 https://59d7d6f47d7fc.streamlock.net/canale8/canale8/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Gigli Tv
-https://stream3.aswifi.it/giglitv/live/index.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",InfoCilento tv
-https://proxy.media.convergenze.it/InfoCilento/streams/EToxBtWHNs1xJzsx1719408453352.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Italia2 Tv
 https://59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Kaleidos TV
 https://live20.bozztv.com/giatvplayout7/giatv-210097/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Kaleidos Tv (programmazione Twitch)
-https://tivusto.org/sh/kaleidos
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Kaleidos Tv Music
 https://live20.bozztv.com/giatvplayout7/giatv-210201/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Lira Tv
 https://a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Minformo Tv
-https://5db313b643fd8.streamlock.net:443/MinformoTV/MinformoTV/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Nora TV
 https://57068da1deb21.streamlock.net/noratv/noratv/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",OttoChannel
@@ -3841,18 +3811,10 @@ https://load-balancer.azotosolutions.com/cdnedge/smil:live.smil/playlist.m3u8
 https://57068da1deb21.streamlock.net/primatvnapoli/primatvnapoli/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Primaset 149
 https://primaset.servizistreaming.it/hls/streamingcanale1.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Quarto Canale Tv
-https://live.mariatvcdn.com/dialogos/171e41deedf405f10c7dd6311387fb43.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",RCS 75
 https://stream9.xdevel.com/video0s975429-131/stream/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Radio Alfa Lab TV
 https://w1.mediastreaming.it/alfalab/livestream/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Radio Caserta Tv
-https://5f22d76e220e1.streamlock.net/radiocasertatv/radiocasertatv/chunklist_w653518225.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Radio Marte Tv
-https://router.xdevel.com/video0s975753-750/stream/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Rete+ Italia
-https://tivusto.org/sh/retepiuita
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Rtc Quarta Rete
 https://msh0232.stream.seeweb.it/live/stream00.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Salute Channel
@@ -3869,12 +3831,8 @@ https://stream10.xdevel.com/video14s975955-1911/stream/playlist.m3u8
 https://teleclubitalia.iostream.it/teleclubitalia.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Telelaser
 https://585b674743bbb.streamlock.net/9022/9022/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Telenuova
-https://tivusto.org/sh/telenuova
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Tv Yes Italia
 https://stream1.aswifi.it/radioyes/live/index.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",VideoNola
-https://videonola.aswifi.it/videonolaabr/live_hi/index.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Campania",Village Tv
 https://stream3.ondaweb.tv/hls/villagetv/0_1/index.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Emilia Romagna",12 Tv Parma
@@ -3885,16 +3843,10 @@ https://dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/p
 https://5f22d76e220e1.streamlock.net/ditv80/ditv80/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Emilia Romagna",Di-tv 92
 https://media2021.rtvweb.com/di_tv_92/live/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Emilia Romagna",ETV Rete7
-https://live.ipstream.it/etv/etv.stream/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Emilia Romagna",Icaro Tv
 https://59d7d6f47d7fc.streamlock.net/icarotv/icarotv/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Emilia Romagna",MadeinBO Radio Tv
 https://srvx1.selftv.video/dmchannel/live/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Emilia Romagna",RTA Videotaro
-https://tivusto.org/sh/rtavideotaro
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Emilia Romagna",Radio Nettuno Bologna Uno
-https://tivusto.org/sh/bolognauno
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Emilia Romagna",Rete 8 Vga
 https://dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S29887338/irn4sIk4aeF2/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Emilia Romagna",Tele Romagna 24
@@ -3905,8 +3857,6 @@ https://livetr.teleromagna.it/teleromagna/live/playlist.m3u8
 https://59d7d6f47d7fc.streamlock.net/rs2/rs2/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Emilia Romagna",TelelibertÃ ( Piacenza )
 https://liberta.cdn.streamup.eu/origin/teleliberta_abr/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Emilia Romagna",Telesanterno
-https://64b16f23efbee.streamlock.net/telesanterno/telesanterno/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Emilia Romagna",Telestense
 https://5e73cf528f404.streamlock.net/TeleEstense/livestream/chunklist_w530758405.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Emilia Romagna",Teletricolore
@@ -3915,36 +3865,22 @@ http://api.new.livestream.com/accounts/701633/events/4147166/live.m3u8
 https://59d7d6f47d7fc.streamlock.net/tvqui/tvqui/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Emilia Romagna",Videoregione
 https://stream.vr99.it/vr99.mp4?tkn=497649119
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Friuli Venezia Giulia",Antenna Tre Nordest
-https://59d7d6f47d7fc.streamlock.net/antennatreveneto/antennatreveneto.stream/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Friuli Venezia Giulia",Canale 77
 https://load-balancer.azotosolutions.com/cdnedge16/smil:live16.smil/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Friuli Venezia Giulia",Ran Friul
-https://5f22d76e220e1.streamlock.net/RanGem/RanGem/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Friuli Venezia Giulia",SuperSix 24
 https://5db313b643fd8.streamlock.net/SUPERSIXLombardia/SUPERSIXLombardia/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Friuli Venezia Giulia",TV 12 Medianordest
-https://59d7d6f47d7fc.streamlock.net/tv12/tv12/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Friuli Venezia Giulia",TeleFriuli
 https://5757bf2aa08e42248fb9b9d620f5d900.msvdn.net/live/S11646715/pE3ax0lT0rBd/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Friuli Venezia Giulia",TeleQuattro
-https://59d7d6f47d7fc.streamlock.net/telequattro/telequattro/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lazio",Canale 10
 https://nrvideo1.newradio.it/desxcerbht/desxcerbht/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lazio",Canale 81 Lazio
 https://5f22d76e220e1.streamlock.net/canale81lazio/canale81lazio/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lazio",Canale21 Extra
-https://0ff9dd7fe9b64bc08a5fc4ed525454c3.msvdn.net/live/S42170132/sT6C3LFaD1iA/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lazio",Centro Serena
 https://streaming.softwarecreation.it/teleitalia/teleitalia/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lazio",Gold TV Roma
 https://streaming.softwarecreation.it/GoldTv/GoldTv/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lazio",LazioTV
 https://streaming.softwarecreation.it/LazioTv/LazioTv/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lazio",Radio Core de Roma Tv
-https://stream3.aswifi.it/radiocore/live/index.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lazio",Radio Roma Capitale TV
-https://tivusto.org/sh/romacap
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lazio",Rete Oro
 https://5926fc9c7c5b2.streamlock.net/9094/9094/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lazio",Rieti Channel
@@ -3963,16 +3899,10 @@ https://57068da1deb21.streamlock.net/teletibur/teletibur/chunklist_w1505891546.m
 https://streaming.softwarecreation.it/TR118/TR118/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Liguria",111 Tv
 https://5db313b643fd8.streamlock.net/111/111/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Liguria",Entella Tv
-https://5f22d76e220e1.streamlock.net/EntellaTV/EntellaTV/chunklist_w217528347.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Liguria",Luna TV
-https://5f22d76e220e1.streamlock.net/lunatv/lunatv/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Liguria",Primocanale
 https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Liguria",Tele Liguria Sud
 https://5f22d76e220e1.streamlock.net/tls/tls/chunklist_w679023458.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Liguria",TeleCupole Liguria
-https://d4k.it/hls/live3/live.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Liguria",TeleGenova
 https://64b16f23efbee.streamlock.net/telegenova/telegenova/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Liguria",Telecity Liguria
@@ -3987,20 +3917,12 @@ https://streamcdng10-db142859fd5541b09de25d6507f1f2d3.msvdn.net/live/S17501676/o
 https://cdn2.streamshow.it/cloud-cremona1/cremona1/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lombardia",E'live Brescia Tv
 https://59d7d6f47d7fc.streamlock.net/elivebresciatv/elivebresciatv/chunklist_w1234149773.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lombardia",Espansione TV
-https://srvx1.selftv.video/espansione/smil:live.smil/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lombardia",L' Auto del Giorno
-https://5f22d76e220e1.streamlock.net/autodelgiorno/autodelgiorno/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lombardia",Lombardia Tv
 https://5db313b643fd8.streamlock.net/lmbiatv/lmbiatv/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lombardia",Milano Pavia TV
-https://59d7d6f47d7fc.streamlock.net/telepavia/telepavia/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lombardia",Onda Novara TV
 https://585b674743bbb.streamlock.net/9006/9006/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lombardia",PiÃ¹ Valli TV
 https://5db313b643fd8.streamlock.net/piuvallitv/piuvallitv/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lombardia",Radiorizzonti Tv
-https://video.radiorizzonti.com/hls/orizzonti.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lombardia",Rete 55
 https://live1.giocabet.tv/stream/6/index.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lombardia",TSN Livigno
@@ -4023,16 +3945,12 @@ https://59d7d6f47d7fc.streamlock.net/teleleonessa/teleleonessa/chunklist_w573230
 https://5ce9406b73c33.streamlock.net/TeleMantova/livestream/chunklist_w219870635.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lombardia",TeleMilano
 https://648026e87a75e.streamlock.net/telemilano/telemilano/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lombardia",TeleVallassina
-https://tivusto.org/sh/televallassina
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lombardia",Telecity Lombardia
 https://64b16f23efbee.streamlock.net/telecitylombardia/telecitylombardia/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lombardia",Telelombardia (Offline)
 https://sportitaliaamd.akamaized.net/live/Telelombardia/hls/1CCCD0BCA2F9C979BC0632230F8E31EAEA41562B/index.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lombardia",Telenova Milano
 https://64b16f23efbee.streamlock.net/telenova/telenova/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lombardia",Telereporter
-https://5f22d76e220e1.streamlock.net/telereporter/telereporter/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lombardia",Tsn Tele Sondrio News
 https://189790-castr.akamaized.net/633d685a281cd401ae82c2f7/live_bc04bf70449f11ed80952100db9e5fd9/tracks-v1a1/rewind-3600.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Lombardia",Unica Tv
@@ -4041,16 +3959,10 @@ https://streamcdnf28-db142859fd5541b09de25d6507f1f2d3.msvdn.net/live/S84376118/g
 https://stream3.xdevel.com/video0s975447-164/stream/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Marche",EmmeTv
 https://ssh101-fl.bozztv.com/ssh101/emmetv89/index.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Marche",Etv +
-https://live.ipstream.it/etvmarche2/etvmarche2.stream/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Marche",Etv Marche
-https://live.ipstream.it/etvmarche/etvmarche.stream/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Marche",Rossini Tv
 https://stream.rossinitv.it/memfs/3bca4ad7-adfc-4610-ac0e-e826743ddc57.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Marche",TVRS
 https://cdn8.streamshow.it/cloud-tvrs/tvrs/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Marche",Tele2000
-https://tivusto.org/sh/tele2000live
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Marche",Vera TV
 https://cdn9.streamshow.it/cloud-veratv/veratv/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Molise",TLT Molise
@@ -4061,28 +3973,14 @@ https://live.tvimolise.it/memfs/141a8c20-829a-4e01-92e1-0df3bab131a8.m3u8
 https://5a1178b42cc03.streamlock.net/trsptv/trsptv/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Piemonte",GRP Televisione
 https://webstream.multistream.it/memfs/a3195c96-f884-4c74-924f-2648814fc0b5.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Piemonte",Primantenna
-https://5f22d76e220e1.streamlock.net/primantenna14/primantenna14/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Piemonte",Rete Biella
 https://sb.top-ix.org/retebiella/streaming/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Piemonte",SestaRete (Piemonte)
-https://stream10.xdevel.com/video0s977089-1792/stream/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Piemonte",TeleCupole
-https://d4k.it/hls/live2/live.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Piemonte",TeleRitmo
 https://ed06.top-ix.org/avtvlive/teleritmo/streaming/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Piemonte",Telegranda (Offline)
-https://tivusto.org/sh/granda
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Piemonte",VCO Azzurra TV
 https://ed04.top-ix.org/avtvlive/azzurra/streaming/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Piemonte",Video Nord
-https://tivusto.org/sh/vidnord
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Piemonte",Video Novara
 https://ed04.top-ix.org/avtvlive/videonovara/streaming/chunklist_w1517872620.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Piemonte",Video Servizi Web Tv 1
-https://stmv1.srvif.com/nazionale1/nazionale1/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Piemonte",Video Servizi Web Tv Rete Asti
-https://stmv1.srvif.com/asti/asti/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Puglia",Canale 2
 https://59d7d6f47d7fc.streamlock.net/canale2/canale2/chunklist_w811855890.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Puglia",Canale 7
@@ -4093,26 +3991,14 @@ https://585b674743bbb.streamlock.net/9026/9026/playlist.m3u8
 https://ns333420.ip-37-187-126.eu/hls/mystream.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Puglia",Gargano TV
 https://load-balancer.azotosolutions.com/cdnedge3/smil:live3.smil/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Puglia",Jo TV
-https://tivusto.org/sh/jotv
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Puglia",Mediterranea Tv
-https://stream1.aswifi.it/mediterraneatv/live/index.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Puglia",RTM
 https://5f22d76e220e1.streamlock.net/rtm/rtm/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Puglia",Studio 100
 https://cdn16.streamshow.it/cloud-studio100/studio100/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Puglia",Tele Norba (08-18)
-https://stream3.xdevel.com/video0s976570-1422/stream/playlist_dvr.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Puglia",TeleBari
 https://w1.mediastreaming.it/telebari/livestream/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Puglia",TeleNorba
 https://stream10.xdevel.com/video2s976570-2117/stream/playlist_dvr.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Puglia",TeleRadioErre
-https://59d7d6f47d7fc.streamlock.net/teleradioerre/teleradioerre/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Puglia",Teleblu
-https://58d921499d3d3.streamlock.net/Teleblu/livestream/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Puglia",Teledehon
-https://5f22d76e220e1.streamlock.net/Teledehon/smil:Teledehon.smil/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Puglia",Telefoggia
 http://wms.shared.streamshow.it/telefoggia/mp4:telefoggia/chunklist_w386788975.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Puglia",Telemajg
@@ -4123,10 +4009,6 @@ https://58d921499d3d3.streamlock.net/TeleRama/livestream/playlist.m3u8
 https://80.teletrullo.tv/hls/teletrullo2.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Puglia",Trc Santeramo
 https://stream7.livinlive.it/trc/trc/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Puglia",Video M Italia
-https://stream10.xdevel.com/video1s975675-1403/stream/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sardegna",Canale 48 Sardegna
-https://tivusto.org/sh/canale48
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sardegna",Odeon 24 Netweek
 https://streaming.softwarecreation.it/Odeon24SA/Odeon24SA/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sardegna",Radio Televisione Sarda
@@ -4139,82 +4021,32 @@ https://streamcdnf35-7e1cc2454f2242afabe05cc0a2f483cd.msvdn.net/live/S30721796/Z
 https://load-balancer.azotosolutions.com/cdnedge10/smil:live10.smil/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sardegna",TeleCostaSmeralda
 https://streamcdnf25-7e1cc2454f2242afabe05cc0a2f483cd.msvdn.net/tcs_live/tcs/tcs/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sardegna",TeleSardegna
-https://streamcdnf37-f54364fcc4f84d9d9a72c8915e72704b.msvdn.net/live/S95445963/z3dZO4LpABmG/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sardegna",Teleregione Live (Ex Gallura live)
-https://tivusto.org/sh/teeregsard
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sardegna",Uno4 Tv
 https://cdn.uno4.it/index.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sardegna",Videolina
 https://7e1cc2454f2242afabe05cc0a2f483cd.msvdn.net/videolina/videolina_live/videolina_live/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",ANS Tv TeleMessina
-https://tivusto.org/sh/ansmessina
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Agrigento Tv
-https://tivusto.org/sh/agrigentotv
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Alpauno
 https://5f22d76e220e1.streamlock.net/alpaunotv/alpaunotv/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Antenna Sicilia
-https://tivusto.org/sh/antennasicilia
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Antenna Uno Lentini
-https://stream9.xdevel.com/video0s976442-1228/stream/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Canale 2 TP (Offline)
-https://tivusto.org/sh/canale2trapani
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Canale 66
-https://tivusto.org/sh/canale66
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Canale 8
-https://tivusto.org/sh/can8avola
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Canale 97 Sicilia
 https://5db313b643fd8.streamlock.net/canale97/canale97/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Etna Espresso Channel
-https://tivusto.org/sh/etnach
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Globus Television
-https://5f22d76e220e1.streamlock.net/globustelevision/globustelevision/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Madonie Tv
-https://tivusto.org/sh/madonietv
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Nuova Tv 1
 https://nuovatv.net:8443/tv/stream.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Nuova Tv 2
-https://nuovatv.net:8443/tv2/stream.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Onda Tv
 https://5926fc9c7c5b2.streamlock.net/9040/9040/chunklist_w1247497225.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Prima Tv Catania
-https://5db313b643fd8.streamlock.net/PrimaTV/PrimaTV/chunklist_w1827249215.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",RMC 101 TV
-https://5db313b643fd8.streamlock.net/RMC101TV/RMC101TV/chunklist_w2083631440.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",RTP
 http://flash2.xdevel.com/rtptv/rtptv/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Radio Pantelleria
-https://tivusto.org/sh/radiopantelleria
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Rei Tv
-https://5f22d76e220e1.streamlock.net/reitv/reitv/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Rete Chiara
-https://tivusto.org/sh/retechiara
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Sestarete Tv
 https://64b16f23efbee.streamlock.net/sestarete/sestarete/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Sicilia 24
 https://5f22d76e220e1.streamlock.net/sicilia24/sicilia24/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Sicilia 7
-https://tivusto.org/sh/sic7
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Siciliauno
-https://tivusto.org/sh/sicilia1
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",TCF TV
 https://stream10.xdevel.com/video1s977294-1864/stream/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",TFN Caltanissetta
-https://tivusto.org/sh/tfn
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",TGS Giornale di Sicilia
 https://stream7.xdevel.com/video1s975436-829/stream/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",TRIS Siracusa
-https://streaming.teletris.it/tmp_hls/live/index.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",TVA Tele Video Agrigento
 https://media2021.rtvweb.com/tva/live/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",TVR Sicilia Music
-https://tivusto.org/sh/sicmusic
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",TVR Xenon
 https://load-balancer.azotosolutions.com/cdnedge4/smil:live4.smil/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Tele Eubea
-https://tivusto.org/sh/teleubea
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Tele Iblea
-https://5f22d76e220e1.streamlock.net:443/teleiblea/teleiblea/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Tele One
 https://648026e87a75e.streamlock.net/teleone/teleone/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Tele Radio Monte Kronio (RMK TV)
@@ -4229,48 +4061,26 @@ https://live.mariatvcdn.com/telemistretta/8fbcd205ada81b295ee6c211c3a80dde.sdp/p
 https://stream10.xdevel.com/video0s977504-2067/stream/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Teleacras
 https://5db313b643fd8.streamlock.net/teleacras/teleacras/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Telecolor Catania
-https://tivusto.org/sh/telecolorcat
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Telegela
 https://64b16f23efbee.streamlock.net/telegela/telegela/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Telejato
 https://648026e87a75e.streamlock.net/telejato/telejato/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Telejonica
-https://tivusto.org/sh/jonica
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Telerent 7 Gold (flusso .mdp)
 https://5db313b643fd8.streamlock.net/telerent/telerent/manifest_w513650171.mpd
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Telesud3 Trapani
-https://64b16f23efbee.streamlock.net/asdfgh/asdfgh/chunklist_w1777515764.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Televallo
 https://64b16f23efbee.streamlock.net/televallo/televallo/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Video 66 Siracusa
-https://tivusto.org/sh/video66sirac
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Video Mediterraneo
 https://streamcdnb4-bfbe5f347ac4424faf719dda285bc39e.msvdn.net/live/S54897858/4gWO7tTzpK3N/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Video Regione Sicilia
 https://57214cb172d84f8cb311b91513952b03.msvdn.net/live/S40896499/ZuaLjACsWIL4/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Video Star TV
-https://stream9.xdevel.com/video0s976556-1321/stream/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",WLTV
-https://5db313b643fd8.streamlock.net/WLTV/WLTV/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",YVII TV
-http://80.211.72.5/hls/yviitv.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Zerouno TV
-https://5f22d76e220e1.streamlock.net/zerounotvmusic/zerounotvmusic/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Sicilia",Zerouno Tv News
-https://5f22d76e220e1.streamlock.net/01news/01news/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Toscana",Antenna 3 Toscana
 https://media2021.rtvweb.com/antenna3massa/a3/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Toscana",Canale 3
 https://stream4.xdevel.com/video0s976737-1453/stream/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Toscana",Clivo Tv
-https://str61.fluid.stream/ClivoTV/livestream/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Toscana",Italia 7
 https://streaming.softwarecreation.it/Italia7/Italia7/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Toscana",NTi Canale 93
 https://www.ntimedia.it/video/S0B/S0B_master.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Toscana",Siena Tv
-https://router.xdevel.com/video0s976727-1441/stream/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Toscana",TV Prato
 https://live.mariatvcdn.com/tvprato/2db0dd5674586686a867ec52c3aa8e06.sdp/mono.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Toscana",TV9 Telemaremma
@@ -4281,8 +4091,6 @@ https://oj7lnw79lg82-hls-live.mariatvcdn.it/mariatvcdn/70564e1c6884c007c76f0c128
 https://m.iostream.it/hls/teatrotv/teatrotv.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Toscana",Tele Idea
 https://5b38ce71f1f00.streamlock.net/8334/8334/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Toscana",Tele Regione Toscana
-https://59d7d6f47d7fc.streamlock.net/moresporttv/moresporttv/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Toscana",TeleGranducato
 https://www.granducatotv.eu/tv/granducato/hls/index.flashls.m3u8.php?cid=0&m3u8=.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Toscana",TeleSanDomenico (TSD TV Arezzo)
@@ -4293,8 +4101,6 @@ https://5f22d76e220e1.streamlock.net/telecentro2/telecentro2/playlist.m3u8
 https://streamcdnb2-cb01a76aa80f4069b2bf82c90466134a.msvdn.net/live/S79636643/7iyY76l3IDBd/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Toscana",Televaldarno RTV38
 https://845d8509d2cb4f249dd0b2ae5755b6c2.msvdn.net/rtv38/rtv38_live_main/mainabr/playlist_dvr.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Toscana",Tv 1 Toscana
-https://stream.mariatvcdn.com/tv1/deb10bae362f810630ec3abedcae5894.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Trentino Alto Adige",AltoAdige TV
 https://5f204aff97bee.streamlock.net/AltoAdigeTV/livestream/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Trentino Alto Adige",Peer TV Alto Adige
@@ -4311,8 +4117,6 @@ https://5e73cf528f404.streamlock.net/TrentinoTV/livestream/playlist.m3u8
 https://stream9.xdevel.com/video0s976364-1176/stream/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Umbria",Retesole Umbria
 https://5926fc9c7c5b2.streamlock.net/9332/9332/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Umbria",T.R.G. Tv (Tele Radio Gubbio)
-https://www.trgmedia.it/hls/livestreamHD.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Valle D'Aosta",Telecity Valle D'Aosta
 https://64b16f23efbee.streamlock.net/telecityvda/telecityvda/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Veneto",Cafe TV 24
@@ -4321,12 +4125,8 @@ https://srvx1.selftv.video/cafe/live/playlist.m3u8
 https://stream.mariatvcdn.com/teledolomiti/a66b8b8ac2baee06f136e87b9805774d.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Veneto",La Tenda TV
 https://2-fss-1.streamhoster.com/pl_148/206202-2980948-1/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Veneto",Love in Venice (Offline)
-https://59d7d6f47d7fc.streamlock.net/loveinvenice/loveinvenice/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Veneto",Prima Free
 https://5f22d76e220e1.streamlock.net/primafree/primafree/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Veneto",Rete Veneta
-https://59d7d6f47d7fc.streamlock.net/reteveneta/reteveneta/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Veneto",TeleBelluno
 https://g2qd3exzy7an-hls-live.mariatvcdn.it/livetelebelluno/be0e3154b820953ce1a94a937bb2bb5d.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Veneto",TeleVenezia
@@ -4335,10 +4135,6 @@ https://59d7d6f47d7fc.streamlock.net/televenezia/televenezia.stream/playlist.m3u
 https://58d921499d3d3.streamlock.net/TeleArena/TeleArena.stream/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Veneto",TelecittÃ Padova
 https://soobeat.fluid.stream/Telecitta/livestream/playlist.m3u8?FLID=2&type=.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Veneto",Telenuovo (Offline)
-https://ovp2-live.akamaized.net/ac106_live/ac106_source_001_3/playlist.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY REGIONALS / Veneto",Terre Euganee Channel
-https://5f22d76e220e1.streamlock.net/canale3/canale3/playlist.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY SPORTS / SPORT",CHGO Sports
 https://jmp2.uk/rok-b238edf1869657abb47970bc9b7bfce1.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY SPORTS / SPORT",Esports Edge
@@ -4371,8 +4167,6 @@ https://jmp2.uk/rok-11f70f2cc59750f4ad9a019d72ad17b1.m3u8
 https://jmp2.uk/rok-0a1fae7f18a56923219beb5b34b098f3.m3u8
 #EXTINF:-1 group-title="Canali italiani / ITALY SPORTS / SPORT",beIN SPORTS Xtra en Español
 https://jmp2.uk/rok-909b1PbWWqgKDBDorh525uecKaGZD21FGSoCeR.m3u8
-#EXTINF:-1 group-title="Canali italiani / ITALY SPORTS / SPORT",beIN SPORTS Xtra
-https://jmp2.uk/rok-bc932f1PbWWqgKDBDorh525uecKaGZD21FGSoCeR.m3u8
 #EXTINF:-1 group-title="Canali stranieri / Per paese / Regno Unito",5 Cops
 https://jmp2.uk/plu-5d2c571faeb3e2738ae27933.m3u8
 #EXTINF:-1 group-title="Canali stranieri / Per paese / Regno Unito",Aaj Tak (720p)

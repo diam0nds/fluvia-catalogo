@@ -172831,11 +172831,6 @@
        "name": "Abruzzo",
        "items": [
         {
-         "title": "OndaTv (1984)",
-         "link": "https://tivusto.org/sh/ondatv1984",
-         "media": true
-        },
-        {
          "title": "Rete Tv Italia",
          "link": "https://57068da1deb21.streamlock.net/retetvitalia/retetvitalia/chunklist_w992954157.m3u8"
         },
@@ -172850,15 +172845,6 @@
         {
          "title": "TV1 Sulmona",
          "link": "https://5926fc9c7c5b2.streamlock.net/9114/9114/playlist.m3u8"
-        },
-        {
-         "title": "Telesirio",
-         "link": "https://www.telesirio.it/live/stream.m3u8"
-        },
-        {
-         "title": "Tv Sei (Offline)",
-         "link": "https://tivusto.org/sh/tvsei",
-         "media": true
         }
        ]
       },
@@ -172868,10 +172854,6 @@
         {
          "title": "La Nuova Tv",
          "link": "https://5dcabf026b188.streamlock.net/lanuovatvbas/livestream/playlist.m3u8"
-        },
-        {
-         "title": "Lucania TV (Offline)",
-         "link": "https://cdn15.streamshow.it/cloud-lucaniatv/lucaniatv/playlist.m3u8"
         },
         {
          "title": "Set Tv Cilento",
@@ -172893,10 +172875,6 @@
         {
          "title": "CalabriaUno TV",
          "link": "https://635320cd397eb.streamlock.net/live/calabriaunolive/playlist.m3u8"
-        },
-        {
-         "title": "Calabriasona Tv",
-         "link": "https://59d7d6f47d7fc.streamlock.net/calabriasona/calabriasona/playlist.m3u8"
         },
         {
          "title": "Esperia TV",
@@ -172923,11 +172901,6 @@
          "link": "https://5f22d76e220e1.streamlock.net/mediasud/mediasud/playlist.m3u8"
         },
         {
-         "title": "Onda Tv Calabria",
-         "link": "https://tivusto.org/sh/ondatvcal",
-         "media": true
-        },
-        {
          "title": "Piana TV",
          "link": "https://playerssl.telemia.tv/fileadmin/hls/PianaTV/pianatv_mediachunks.m3u8"
         },
@@ -172944,22 +172917,12 @@
          "link": "https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8"
         },
         {
-         "title": "S1 TV Soverato Uno",
-         "link": "https://tivusto.org/sh/soverato1",
-         "media": true
-        },
-        {
          "title": "Taurianova Tv",
          "link": "https://5f22d76e220e1.streamlock.net/taurianovatv/taurianovatv/playlist.m3u8"
         },
         {
          "title": "Tele Bruzzano",
          "link": "https://playerssl.telemia.tv/fileadmin/hls/Telebruzzano/telebruzzano_mediachunks.m3u8"
-        },
-        {
-         "title": "Tele Magna Graecia",
-         "link": "https://tivusto.org/sh/telemagnagraecia",
-         "media": true
         },
         {
          "title": "Tele Mia Extra",
@@ -172972,10 +172935,6 @@
         {
          "title": "Telejonio",
          "link": "http://59d7d6f47d7fc.streamlock.net/telejonio/telejonio/playlist.m3u8"
-        },
-        {
-         "title": "Telespazio Tv",
-         "link": "https://5f22d76e220e1.streamlock.net/Telespaziotv/Telespaziotv/playlist.m3u8"
         },
         {
          "title": "Teleuropa Network (TEN)",
@@ -172995,25 +172954,8 @@
        "name": "Campania",
        "items": [
         {
-         "title": "Anteprima24",
-         "link": "https://tivusto.org/sh/anteprima24",
-         "media": true
-        },
-        {
-         "title": "Canale 21 Campania",
-         "link": "https://streamcdnb1-0ff9dd7fe9b64bc08a5fc4ed525454c3.msvdn.net/live/S38994111/B7j0ql4XaZtE/playlist.m3u8"
-        },
-        {
          "title": "Canale 8",
          "link": "https://59d7d6f47d7fc.streamlock.net/canale8/canale8/playlist.m3u8"
-        },
-        {
-         "title": "Gigli Tv",
-         "link": "https://stream3.aswifi.it/giglitv/live/index.m3u8"
-        },
-        {
-         "title": "InfoCilento tv",
-         "link": "https://proxy.media.convergenze.it/InfoCilento/streams/EToxBtWHNs1xJzsx1719408453352.m3u8"
         },
         {
          "title": "Italia2 Tv",
@@ -173024,21 +172966,12 @@
          "link": "https://live20.bozztv.com/giatvplayout7/giatv-210097/playlist.m3u8"
         },
         {
-         "title": "Kaleidos Tv (programmazione Twitch)",
-         "link": "https://tivusto.org/sh/kaleidos",
-         "media": true
-        },
-        {
          "title": "Kaleidos Tv Music",
          "link": "https://live20.bozztv.com/giatvplayout7/giatv-210201/playlist.m3u8"
         },
         {
          "title": "Lira Tv",
          "link": "https://a928c0678d284da5b383f29ecc5dfeec.msvdn.net/live/S57315730/8kTBWibNteJA/playlist.m3u8"
-        },
-        {
-         "title": "Minformo Tv",
-         "link": "https://5db313b643fd8.streamlock.net:443/MinformoTV/MinformoTV/playlist.m3u8"
         },
         {
          "title": "Nora TV",
@@ -173057,29 +172990,12 @@
          "link": "https://primaset.servizistreaming.it/hls/streamingcanale1.m3u8"
         },
         {
-         "title": "Quarto Canale Tv",
-         "link": "https://live.mariatvcdn.com/dialogos/171e41deedf405f10c7dd6311387fb43.sdp/playlist.m3u8"
-        },
-        {
          "title": "RCS 75",
          "link": "https://stream9.xdevel.com/video0s975429-131/stream/playlist.m3u8"
         },
         {
          "title": "Radio Alfa Lab TV",
          "link": "https://w1.mediastreaming.it/alfalab/livestream/playlist.m3u8"
-        },
-        {
-         "title": "Radio Caserta Tv",
-         "link": "https://5f22d76e220e1.streamlock.net/radiocasertatv/radiocasertatv/chunklist_w653518225.m3u8"
-        },
-        {
-         "title": "Radio Marte Tv",
-         "link": "https://router.xdevel.com/video0s975753-750/stream/playlist.m3u8"
-        },
-        {
-         "title": "Rete+ Italia",
-         "link": "https://tivusto.org/sh/retepiuita",
-         "media": true
         },
         {
          "title": "Rtc Quarta Rete",
@@ -173114,17 +173030,8 @@
          "link": "https://585b674743bbb.streamlock.net/9022/9022/playlist.m3u8"
         },
         {
-         "title": "Telenuova",
-         "link": "https://tivusto.org/sh/telenuova",
-         "media": true
-        },
-        {
          "title": "Tv Yes Italia",
          "link": "https://stream1.aswifi.it/radioyes/live/index.m3u8"
-        },
-        {
-         "title": "VideoNola",
-         "link": "https://videonola.aswifi.it/videonolaabr/live_hi/index.m3u8"
         },
         {
          "title": "Village Tv",
@@ -173152,26 +173059,12 @@
          "link": "https://media2021.rtvweb.com/di_tv_92/live/playlist.m3u8"
         },
         {
-         "title": "ETV Rete7",
-         "link": "https://live.ipstream.it/etv/etv.stream/playlist.m3u8"
-        },
-        {
          "title": "Icaro Tv",
          "link": "https://59d7d6f47d7fc.streamlock.net/icarotv/icarotv/playlist.m3u8"
         },
         {
          "title": "MadeinBO Radio Tv",
          "link": "https://srvx1.selftv.video/dmchannel/live/playlist.m3u8"
-        },
-        {
-         "title": "RTA Videotaro",
-         "link": "https://tivusto.org/sh/rtavideotaro",
-         "media": true
-        },
-        {
-         "title": "Radio Nettuno Bologna Uno",
-         "link": "https://tivusto.org/sh/bolognauno",
-         "media": true
         },
         {
          "title": "Rete 8 Vga",
@@ -173192,10 +173085,6 @@
         {
          "title": "TelelibertÃ ( Piacenza )",
          "link": "https://liberta.cdn.streamup.eu/origin/teleliberta_abr/playlist.m3u8"
-        },
-        {
-         "title": "Telesanterno",
-         "link": "https://64b16f23efbee.streamlock.net/telesanterno/telesanterno/playlist.m3u8"
         },
         {
          "title": "Telestense",
@@ -173219,32 +173108,16 @@
        "name": "Friuli Venezia Giulia",
        "items": [
         {
-         "title": "Antenna Tre Nordest",
-         "link": "https://59d7d6f47d7fc.streamlock.net/antennatreveneto/antennatreveneto.stream/playlist.m3u8"
-        },
-        {
          "title": "Canale 77",
          "link": "https://load-balancer.azotosolutions.com/cdnedge16/smil:live16.smil/playlist.m3u8"
-        },
-        {
-         "title": "Ran Friul",
-         "link": "https://5f22d76e220e1.streamlock.net/RanGem/RanGem/playlist.m3u8"
         },
         {
          "title": "SuperSix 24",
          "link": "https://5db313b643fd8.streamlock.net/SUPERSIXLombardia/SUPERSIXLombardia/playlist.m3u8"
         },
         {
-         "title": "TV 12 Medianordest",
-         "link": "https://59d7d6f47d7fc.streamlock.net/tv12/tv12/playlist.m3u8"
-        },
-        {
          "title": "TeleFriuli",
          "link": "https://5757bf2aa08e42248fb9b9d620f5d900.msvdn.net/live/S11646715/pE3ax0lT0rBd/playlist.m3u8"
-        },
-        {
-         "title": "TeleQuattro",
-         "link": "https://59d7d6f47d7fc.streamlock.net/telequattro/telequattro/playlist.m3u8"
         }
        ]
       },
@@ -173260,10 +173133,6 @@
          "link": "https://5f22d76e220e1.streamlock.net/canale81lazio/canale81lazio/playlist.m3u8"
         },
         {
-         "title": "Canale21 Extra",
-         "link": "https://0ff9dd7fe9b64bc08a5fc4ed525454c3.msvdn.net/live/S42170132/sT6C3LFaD1iA/playlist.m3u8"
-        },
-        {
          "title": "Centro Serena",
          "link": "https://streaming.softwarecreation.it/teleitalia/teleitalia/playlist.m3u8"
         },
@@ -173274,15 +173143,6 @@
         {
          "title": "LazioTV",
          "link": "https://streaming.softwarecreation.it/LazioTv/LazioTv/playlist.m3u8"
-        },
-        {
-         "title": "Radio Core de Roma Tv",
-         "link": "https://stream3.aswifi.it/radiocore/live/index.m3u8"
-        },
-        {
-         "title": "Radio Roma Capitale TV",
-         "link": "https://tivusto.org/sh/romacap",
-         "media": true
         },
         {
          "title": "Rete Oro",
@@ -173326,24 +173186,12 @@
          "link": "https://5db313b643fd8.streamlock.net/111/111/playlist.m3u8"
         },
         {
-         "title": "Entella Tv",
-         "link": "https://5f22d76e220e1.streamlock.net/EntellaTV/EntellaTV/chunklist_w217528347.m3u8"
-        },
-        {
-         "title": "Luna TV",
-         "link": "https://5f22d76e220e1.streamlock.net/lunatv/lunatv/playlist.m3u8"
-        },
-        {
          "title": "Primocanale",
          "link": "https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8"
         },
         {
          "title": "Tele Liguria Sud",
          "link": "https://5f22d76e220e1.streamlock.net/tls/tls/chunklist_w679023458.m3u8"
-        },
-        {
-         "title": "TeleCupole Liguria",
-         "link": "https://d4k.it/hls/live3/live.m3u8"
         },
         {
          "title": "TeleGenova",
@@ -173379,20 +173227,8 @@
          "link": "https://59d7d6f47d7fc.streamlock.net/elivebresciatv/elivebresciatv/chunklist_w1234149773.m3u8"
         },
         {
-         "title": "Espansione TV",
-         "link": "https://srvx1.selftv.video/espansione/smil:live.smil/playlist.m3u8"
-        },
-        {
-         "title": "L' Auto del Giorno",
-         "link": "https://5f22d76e220e1.streamlock.net/autodelgiorno/autodelgiorno/playlist.m3u8"
-        },
-        {
          "title": "Lombardia Tv",
          "link": "https://5db313b643fd8.streamlock.net/lmbiatv/lmbiatv/playlist.m3u8"
-        },
-        {
-         "title": "Milano Pavia TV",
-         "link": "https://59d7d6f47d7fc.streamlock.net/telepavia/telepavia/playlist.m3u8"
         },
         {
          "title": "Onda Novara TV",
@@ -173401,10 +173237,6 @@
         {
          "title": "PiÃ¹ Valli TV",
          "link": "https://5db313b643fd8.streamlock.net/piuvallitv/piuvallitv/playlist.m3u8"
-        },
-        {
-         "title": "Radiorizzonti Tv",
-         "link": "https://video.radiorizzonti.com/hls/orizzonti.m3u8"
         },
         {
          "title": "Rete 55",
@@ -173451,11 +173283,6 @@
          "link": "https://648026e87a75e.streamlock.net/telemilano/telemilano/playlist.m3u8"
         },
         {
-         "title": "TeleVallassina",
-         "link": "https://tivusto.org/sh/televallassina",
-         "media": true
-        },
-        {
          "title": "Telecity Lombardia",
          "link": "https://64b16f23efbee.streamlock.net/telecitylombardia/telecitylombardia/playlist.m3u8"
         },
@@ -173466,10 +173293,6 @@
         {
          "title": "Telenova Milano",
          "link": "https://64b16f23efbee.streamlock.net/telenova/telenova/playlist.m3u8"
-        },
-        {
-         "title": "Telereporter",
-         "link": "https://5f22d76e220e1.streamlock.net/telereporter/telereporter/playlist.m3u8"
         },
         {
          "title": "Tsn Tele Sondrio News",
@@ -173493,25 +173316,12 @@
          "link": "https://ssh101-fl.bozztv.com/ssh101/emmetv89/index.m3u8"
         },
         {
-         "title": "Etv +",
-         "link": "https://live.ipstream.it/etvmarche2/etvmarche2.stream/playlist.m3u8"
-        },
-        {
-         "title": "Etv Marche",
-         "link": "https://live.ipstream.it/etvmarche/etvmarche.stream/playlist.m3u8"
-        },
-        {
          "title": "Rossini Tv",
          "link": "https://stream.rossinitv.it/memfs/3bca4ad7-adfc-4610-ac0e-e826743ddc57.m3u8"
         },
         {
          "title": "TVRS",
          "link": "https://cdn8.streamshow.it/cloud-tvrs/tvrs/playlist.m3u8"
-        },
-        {
-         "title": "Tele2000",
-         "link": "https://tivusto.org/sh/tele2000live",
-         "media": true
         },
         {
          "title": "Vera TV",
@@ -173544,50 +173354,20 @@
          "link": "https://webstream.multistream.it/memfs/a3195c96-f884-4c74-924f-2648814fc0b5.m3u8"
         },
         {
-         "title": "Primantenna",
-         "link": "https://5f22d76e220e1.streamlock.net/primantenna14/primantenna14/playlist.m3u8"
-        },
-        {
          "title": "Rete Biella",
          "link": "https://sb.top-ix.org/retebiella/streaming/playlist.m3u8"
-        },
-        {
-         "title": "SestaRete (Piemonte)",
-         "link": "https://stream10.xdevel.com/video0s977089-1792/stream/playlist.m3u8"
-        },
-        {
-         "title": "TeleCupole",
-         "link": "https://d4k.it/hls/live2/live.m3u8"
         },
         {
          "title": "TeleRitmo",
          "link": "https://ed06.top-ix.org/avtvlive/teleritmo/streaming/playlist.m3u8"
         },
         {
-         "title": "Telegranda (Offline)",
-         "link": "https://tivusto.org/sh/granda",
-         "media": true
-        },
-        {
          "title": "VCO Azzurra TV",
          "link": "https://ed04.top-ix.org/avtvlive/azzurra/streaming/playlist.m3u8"
         },
         {
-         "title": "Video Nord",
-         "link": "https://tivusto.org/sh/vidnord",
-         "media": true
-        },
-        {
          "title": "Video Novara",
          "link": "https://ed04.top-ix.org/avtvlive/videonovara/streaming/chunklist_w1517872620.m3u8"
-        },
-        {
-         "title": "Video Servizi Web Tv 1",
-         "link": "https://stmv1.srvif.com/nazionale1/nazionale1/playlist.m3u8"
-        },
-        {
-         "title": "Video Servizi Web Tv Rete Asti",
-         "link": "https://stmv1.srvif.com/asti/asti/playlist.m3u8"
         }
        ]
       },
@@ -173615,15 +173395,6 @@
          "link": "https://load-balancer.azotosolutions.com/cdnedge3/smil:live3.smil/playlist.m3u8"
         },
         {
-         "title": "Jo TV",
-         "link": "https://tivusto.org/sh/jotv",
-         "media": true
-        },
-        {
-         "title": "Mediterranea Tv",
-         "link": "https://stream1.aswifi.it/mediterraneatv/live/index.m3u8"
-        },
-        {
          "title": "RTM",
          "link": "https://5f22d76e220e1.streamlock.net/rtm/rtm/playlist.m3u8"
         },
@@ -173632,28 +173403,12 @@
          "link": "https://cdn16.streamshow.it/cloud-studio100/studio100/playlist.m3u8"
         },
         {
-         "title": "Tele Norba (08-18)",
-         "link": "https://stream3.xdevel.com/video0s976570-1422/stream/playlist_dvr.m3u8"
-        },
-        {
          "title": "TeleBari",
          "link": "https://w1.mediastreaming.it/telebari/livestream/playlist.m3u8"
         },
         {
          "title": "TeleNorba",
          "link": "https://stream10.xdevel.com/video2s976570-2117/stream/playlist_dvr.m3u8"
-        },
-        {
-         "title": "TeleRadioErre",
-         "link": "https://59d7d6f47d7fc.streamlock.net/teleradioerre/teleradioerre/playlist.m3u8"
-        },
-        {
-         "title": "Teleblu",
-         "link": "https://58d921499d3d3.streamlock.net/Teleblu/livestream/playlist.m3u8"
-        },
-        {
-         "title": "Teledehon",
-         "link": "https://5f22d76e220e1.streamlock.net/Teledehon/smil:Teledehon.smil/playlist.m3u8"
         },
         {
          "title": "Telefoggia",
@@ -173674,21 +173429,12 @@
         {
          "title": "Trc Santeramo",
          "link": "https://stream7.livinlive.it/trc/trc/playlist.m3u8"
-        },
-        {
-         "title": "Video M Italia",
-         "link": "https://stream10.xdevel.com/video1s975675-1403/stream/playlist.m3u8"
         }
        ]
       },
       {
        "name": "Sardegna",
        "items": [
-        {
-         "title": "Canale 48 Sardegna",
-         "link": "https://tivusto.org/sh/canale48",
-         "media": true
-        },
         {
          "title": "Odeon 24 Netweek",
          "link": "https://streaming.softwarecreation.it/Odeon24SA/Odeon24SA/playlist.m3u8"
@@ -173714,15 +173460,6 @@
          "link": "https://streamcdnf25-7e1cc2454f2242afabe05cc0a2f483cd.msvdn.net/tcs_live/tcs/tcs/playlist.m3u8"
         },
         {
-         "title": "TeleSardegna",
-         "link": "https://streamcdnf37-f54364fcc4f84d9d9a72c8915e72704b.msvdn.net/live/S95445963/z3dZO4LpABmG/playlist.m3u8"
-        },
-        {
-         "title": "Teleregione Live (Ex Gallura live)",
-         "link": "https://tivusto.org/sh/teeregsard",
-         "media": true
-        },
-        {
          "title": "Uno4 Tv",
          "link": "https://cdn.uno4.it/index.m3u8"
         },
@@ -173736,98 +173473,24 @@
        "name": "Sicilia",
        "items": [
         {
-         "title": "ANS Tv TeleMessina",
-         "link": "https://tivusto.org/sh/ansmessina",
-         "media": true
-        },
-        {
-         "title": "Agrigento Tv",
-         "link": "https://tivusto.org/sh/agrigentotv",
-         "media": true
-        },
-        {
          "title": "Alpauno",
          "link": "https://5f22d76e220e1.streamlock.net/alpaunotv/alpaunotv/playlist.m3u8"
-        },
-        {
-         "title": "Antenna Sicilia",
-         "link": "https://tivusto.org/sh/antennasicilia",
-         "media": true
-        },
-        {
-         "title": "Antenna Uno Lentini",
-         "link": "https://stream9.xdevel.com/video0s976442-1228/stream/playlist.m3u8"
-        },
-        {
-         "title": "Canale 2 TP (Offline)",
-         "link": "https://tivusto.org/sh/canale2trapani",
-         "media": true
-        },
-        {
-         "title": "Canale 66",
-         "link": "https://tivusto.org/sh/canale66",
-         "media": true
-        },
-        {
-         "title": "Canale 8",
-         "link": "https://tivusto.org/sh/can8avola",
-         "media": true
         },
         {
          "title": "Canale 97 Sicilia",
          "link": "https://5db313b643fd8.streamlock.net/canale97/canale97/playlist.m3u8"
         },
         {
-         "title": "Etna Espresso Channel",
-         "link": "https://tivusto.org/sh/etnach",
-         "media": true
-        },
-        {
-         "title": "Globus Television",
-         "link": "https://5f22d76e220e1.streamlock.net/globustelevision/globustelevision/playlist.m3u8"
-        },
-        {
-         "title": "Madonie Tv",
-         "link": "https://tivusto.org/sh/madonietv",
-         "media": true
-        },
-        {
          "title": "Nuova Tv 1",
          "link": "https://nuovatv.net:8443/tv/stream.m3u8"
-        },
-        {
-         "title": "Nuova Tv 2",
-         "link": "https://nuovatv.net:8443/tv2/stream.m3u8"
         },
         {
          "title": "Onda Tv",
          "link": "https://5926fc9c7c5b2.streamlock.net/9040/9040/chunklist_w1247497225.m3u8"
         },
         {
-         "title": "Prima Tv Catania",
-         "link": "https://5db313b643fd8.streamlock.net/PrimaTV/PrimaTV/chunklist_w1827249215.m3u8"
-        },
-        {
-         "title": "RMC 101 TV",
-         "link": "https://5db313b643fd8.streamlock.net/RMC101TV/RMC101TV/chunklist_w2083631440.m3u8"
-        },
-        {
          "title": "RTP",
          "link": "http://flash2.xdevel.com/rtptv/rtptv/playlist.m3u8"
-        },
-        {
-         "title": "Radio Pantelleria",
-         "link": "https://tivusto.org/sh/radiopantelleria",
-         "media": true
-        },
-        {
-         "title": "Rei Tv",
-         "link": "https://5f22d76e220e1.streamlock.net/reitv/reitv/playlist.m3u8"
-        },
-        {
-         "title": "Rete Chiara",
-         "link": "https://tivusto.org/sh/retechiara",
-         "media": true
         },
         {
          "title": "Sestarete Tv",
@@ -173838,53 +173501,20 @@
          "link": "https://5f22d76e220e1.streamlock.net/sicilia24/sicilia24/playlist.m3u8"
         },
         {
-         "title": "Sicilia 7",
-         "link": "https://tivusto.org/sh/sic7",
-         "media": true
-        },
-        {
-         "title": "Siciliauno",
-         "link": "https://tivusto.org/sh/sicilia1",
-         "media": true
-        },
-        {
          "title": "TCF TV",
          "link": "https://stream10.xdevel.com/video1s977294-1864/stream/playlist.m3u8"
-        },
-        {
-         "title": "TFN Caltanissetta",
-         "link": "https://tivusto.org/sh/tfn",
-         "media": true
         },
         {
          "title": "TGS Giornale di Sicilia",
          "link": "https://stream7.xdevel.com/video1s975436-829/stream/playlist.m3u8"
         },
         {
-         "title": "TRIS Siracusa",
-         "link": "https://streaming.teletris.it/tmp_hls/live/index.m3u8"
-        },
-        {
          "title": "TVA Tele Video Agrigento",
          "link": "https://media2021.rtvweb.com/tva/live/playlist.m3u8"
         },
         {
-         "title": "TVR Sicilia Music",
-         "link": "https://tivusto.org/sh/sicmusic",
-         "media": true
-        },
-        {
          "title": "TVR Xenon",
          "link": "https://load-balancer.azotosolutions.com/cdnedge4/smil:live4.smil/playlist.m3u8"
-        },
-        {
-         "title": "Tele Eubea",
-         "link": "https://tivusto.org/sh/teleubea",
-         "media": true
-        },
-        {
-         "title": "Tele Iblea",
-         "link": "https://5f22d76e220e1.streamlock.net:443/teleiblea/teleiblea/playlist.m3u8"
         },
         {
          "title": "Tele One",
@@ -173915,11 +173545,6 @@
          "link": "https://5db313b643fd8.streamlock.net/teleacras/teleacras/playlist.m3u8"
         },
         {
-         "title": "Telecolor Catania",
-         "link": "https://tivusto.org/sh/telecolorcat",
-         "media": true
-        },
-        {
          "title": "Telegela",
          "link": "https://64b16f23efbee.streamlock.net/telegela/telegela/playlist.m3u8"
         },
@@ -173928,26 +173553,12 @@
          "link": "https://648026e87a75e.streamlock.net/telejato/telejato/playlist.m3u8"
         },
         {
-         "title": "Telejonica",
-         "link": "https://tivusto.org/sh/jonica",
-         "media": true
-        },
-        {
          "title": "Telerent 7 Gold (flusso .mdp)",
          "link": "https://5db313b643fd8.streamlock.net/telerent/telerent/manifest_w513650171.mpd"
         },
         {
-         "title": "Telesud3 Trapani",
-         "link": "https://64b16f23efbee.streamlock.net/asdfgh/asdfgh/chunklist_w1777515764.m3u8"
-        },
-        {
          "title": "Televallo",
          "link": "https://64b16f23efbee.streamlock.net/televallo/televallo/playlist.m3u8"
-        },
-        {
-         "title": "Video 66 Siracusa",
-         "link": "https://tivusto.org/sh/video66sirac",
-         "media": true
         },
         {
          "title": "Video Mediterraneo",
@@ -173956,26 +173567,6 @@
         {
          "title": "Video Regione Sicilia",
          "link": "https://57214cb172d84f8cb311b91513952b03.msvdn.net/live/S40896499/ZuaLjACsWIL4/playlist.m3u8"
-        },
-        {
-         "title": "Video Star TV",
-         "link": "https://stream9.xdevel.com/video0s976556-1321/stream/playlist.m3u8"
-        },
-        {
-         "title": "WLTV",
-         "link": "https://5db313b643fd8.streamlock.net/WLTV/WLTV/playlist.m3u8"
-        },
-        {
-         "title": "YVII TV",
-         "link": "http://80.211.72.5/hls/yviitv.m3u8"
-        },
-        {
-         "title": "Zerouno TV",
-         "link": "https://5f22d76e220e1.streamlock.net/zerounotvmusic/zerounotvmusic/playlist.m3u8"
-        },
-        {
-         "title": "Zerouno Tv News",
-         "link": "https://5f22d76e220e1.streamlock.net/01news/01news/playlist.m3u8"
         }
        ]
       },
@@ -173991,20 +173582,12 @@
          "link": "https://stream4.xdevel.com/video0s976737-1453/stream/playlist.m3u8"
         },
         {
-         "title": "Clivo Tv",
-         "link": "https://str61.fluid.stream/ClivoTV/livestream/playlist.m3u8"
-        },
-        {
          "title": "Italia 7",
          "link": "https://streaming.softwarecreation.it/Italia7/Italia7/playlist.m3u8"
         },
         {
          "title": "NTi Canale 93",
          "link": "https://www.ntimedia.it/video/S0B/S0B_master.m3u8"
-        },
-        {
-         "title": "Siena Tv",
-         "link": "https://router.xdevel.com/video0s976727-1441/stream/playlist.m3u8"
         },
         {
          "title": "TV Prato",
@@ -174027,10 +173610,6 @@
          "link": "https://5b38ce71f1f00.streamlock.net/8334/8334/playlist.m3u8"
         },
         {
-         "title": "Tele Regione Toscana",
-         "link": "https://59d7d6f47d7fc.streamlock.net/moresporttv/moresporttv/playlist.m3u8"
-        },
-        {
          "title": "TeleGranducato",
          "link": "https://www.granducatotv.eu/tv/granducato/hls/index.flashls.m3u8.php?cid=0&m3u8=.m3u8",
          "media": true
@@ -174050,10 +173629,6 @@
         {
          "title": "Televaldarno RTV38",
          "link": "https://845d8509d2cb4f249dd0b2ae5755b6c2.msvdn.net/rtv38/rtv38_live_main/mainabr/playlist_dvr.m3u8"
-        },
-        {
-         "title": "Tv 1 Toscana",
-         "link": "https://stream.mariatvcdn.com/tv1/deb10bae362f810630ec3abedcae5894.sdp/playlist.m3u8"
         }
        ]
       },
@@ -174096,10 +173671,6 @@
         {
          "title": "Retesole Umbria",
          "link": "https://5926fc9c7c5b2.streamlock.net/9332/9332/playlist.m3u8"
-        },
-        {
-         "title": "T.R.G. Tv (Tele Radio Gubbio)",
-         "link": "https://www.trgmedia.it/hls/livestreamHD.m3u8"
         }
        ]
       },
@@ -174128,16 +173699,8 @@
          "link": "https://2-fss-1.streamhoster.com/pl_148/206202-2980948-1/playlist.m3u8"
         },
         {
-         "title": "Love in Venice (Offline)",
-         "link": "https://59d7d6f47d7fc.streamlock.net/loveinvenice/loveinvenice/playlist.m3u8"
-        },
-        {
          "title": "Prima Free",
          "link": "https://5f22d76e220e1.streamlock.net/primafree/primafree/playlist.m3u8"
-        },
-        {
-         "title": "Rete Veneta",
-         "link": "https://59d7d6f47d7fc.streamlock.net/reteveneta/reteveneta/playlist.m3u8"
         },
         {
          "title": "TeleBelluno",
@@ -174154,14 +173717,6 @@
         {
          "title": "TelecittÃ Padova",
          "link": "https://soobeat.fluid.stream/Telecitta/livestream/playlist.m3u8?FLID=2&type=.m3u8"
-        },
-        {
-         "title": "Telenuovo (Offline)",
-         "link": "https://ovp2-live.akamaized.net/ac106_live/ac106_source_001_3/playlist.m3u8"
-        },
-        {
-         "title": "Terre Euganee Channel",
-         "link": "https://5f22d76e220e1.streamlock.net/canale3/canale3/playlist.m3u8"
         }
        ]
       }
@@ -174237,10 +173792,6 @@
         {
          "title": "beIN SPORTS Xtra en Español",
          "link": "https://jmp2.uk/rok-909b1PbWWqgKDBDorh525uecKaGZD21FGSoCeR.m3u8"
-        },
-        {
-         "title": "beIN SPORTS Xtra",
-         "link": "https://jmp2.uk/rok-bc932f1PbWWqgKDBDorh525uecKaGZD21FGSoCeR.m3u8"
         }
        ]
       }
